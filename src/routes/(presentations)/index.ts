@@ -1,3 +1,4 @@
+import { presentation as pmg } from './PMG/presentation.js';
 import { presentation as test } from './test/presentation.js';
 
-export const presentations = [test];
+export const presentations = [pmg, test];

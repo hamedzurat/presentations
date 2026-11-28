@@ -33,3 +33,8 @@ After completing the code, ask the user if they want a playground link. Only cal
 ### **Neo-Retro skill**
 
 Follow `.agents/skills/neo-retro/SKILL.md` when building or changing UI with this design system. It links to focused references for visual guidance, tokens, component choices, examples, and setup.
+
+### **Slide Rules**
+
+- Make sure slide are bento box sylted using the card component. but using algo, place each card in each slide properly.
+- also make sure nothing is overflowing...
