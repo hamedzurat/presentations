@@ -8,8 +8,24 @@
 </script>
 
 <svelte:head>
-  <title>Zurat's Presentations</title>
-  <meta name="description" content="Zurat's presentations" />
+  <title>Presentations by Zurat</title>
+  <meta
+    name="description"
+    content="Explore presentation decks by Zurat, including a case study on modernizing public examination result processing."
+  />
+  <meta property="og:site_name" content="Zurat's Presentations" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Presentations by Zurat" />
+  <meta
+    property="og:description"
+    content="Explore presentation decks by Zurat, including a case study on modernizing public examination result processing."
+  />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Presentations by Zurat" />
+  <meta
+    name="twitter:description"
+    content="Explore presentation decks by Zurat, including a case study on modernizing public examination result processing."
+  />
 </svelte:head>
 
 <div class="bg-background text-foreground min-h-dvh">
