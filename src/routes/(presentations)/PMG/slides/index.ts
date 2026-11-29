@@ -12,15 +12,15 @@ import Slide11, { slideTheme as theme11 } from './11-out-of-scope.svelte';
 import Slide12, { slideTheme as theme12 } from './12-methodology-criteria.svelte';
 import Slide13, { slideTheme as theme13 } from './13-methodology-matrix.svelte';
 import Slide14, { slideTheme as theme14 } from './14-methodology-selection.svelte';
-import Slide15, { slideTheme as theme15 } from './15-wbs-setup.svelte';
-import Slide15Continuation, { slideTheme as theme15Continuation } from './16-wbs-setup-continuation.svelte';
-import Slide16, { slideTheme as theme16 } from './17-wbs-build.svelte';
-import Slide17, { slideTheme as theme17 } from './18-wbs-handover.svelte';
-import Slide18, { slideTheme as theme18 } from './19-risk-plan.svelte';
-import Slide19, { slideTheme as theme19 } from './20-risk-plan.svelte';
-import Slide20, { slideTheme as theme20 } from './21-risk-matrix.svelte';
-import Slide21, { slideTheme as theme21 } from './22-end.svelte';
-import Slide14Rejections, { slideTheme as theme14Rejections } from './methodology-rejections.svelte';
+import Slide15, { slideTheme as theme15 } from './15-methodology-rejections.svelte';
+import Slide16, { slideTheme as theme16 } from './16-wbs-setup.svelte';
+import Slide17, { slideTheme as theme17 } from './17-wbs-setup-continuation.svelte';
+import Slide18, { slideTheme as theme18 } from './18-wbs-build.svelte';
+import Slide19, { slideTheme as theme19 } from './19-wbs-handover.svelte';
+import Slide20, { slideTheme as theme20 } from './20-risk-plan.svelte';
+import Slide21, { slideTheme as theme21 } from './21-risk-plan.svelte';
+import Slide22, { slideTheme as theme22 } from './22-risk-matrix.svelte';
+import Slide23, { slideTheme as theme23 } from './23-end.svelte';
 
 export const slides = [
   { id: 'title', name: 'Title', component: Slide01, theme: theme01 },
@@ -45,20 +45,20 @@ export const slides = [
   {
     id: 'methodology-rejections',
     name: 'Methodology — Rejections',
-    component: Slide14Rejections,
-    theme: theme14Rejections,
+    component: Slide15,
+    theme: theme15,
   },
-  { id: 'wbs-setup', name: 'WBS (1 of 4 — Governance & Requirements)', component: Slide15, theme: theme15 },
+  { id: 'wbs-setup', name: 'WBS (1 of 4 — Governance & Requirements)', component: Slide16, theme: theme16 },
   {
     id: 'wbs-setup-continuation',
     name: 'WBS (2 of 4 — Procurement & Data)',
-    component: Slide15Continuation,
-    theme: theme15Continuation,
+    component: Slide17,
+    theme: theme17,
   },
-  { id: 'wbs-build', name: 'WBS (3 of 4 — ML & Build)', component: Slide16, theme: theme16 },
-  { id: 'wbs-handover', name: 'WBS (4 of 4 — Testing & Handover)', component: Slide17, theme: theme17 },
-  { id: 'risk-plan', name: 'Risk Plan (1/2)', component: Slide18, theme: theme18 },
-  { id: 'risk-plan-continuation', name: 'Risk Plan (2/2)', component: Slide19, theme: theme19 },
-  { id: 'risk-matrix', name: 'Probability–Impact Matrix', component: Slide20, theme: theme20 },
-  { id: 'end', name: 'END', component: Slide21, theme: theme21 },
+  { id: 'wbs-build', name: 'WBS (3 of 4 — ML & Build)', component: Slide18, theme: theme18 },
+  { id: 'wbs-handover', name: 'WBS (4 of 4 — Testing & Handover)', component: Slide19, theme: theme19 },
+  { id: 'risk-plan', name: 'Risk Plan (1/2)', component: Slide20, theme: theme20 },
+  { id: 'risk-plan-continuation', name: 'Risk Plan (2/2)', component: Slide21, theme: theme21 },
+  { id: 'risk-matrix', name: 'Probability–Impact Matrix', component: Slide22, theme: theme22 },
+  { id: 'end', name: 'END', component: Slide23, theme: theme23 },
 ] as const;
