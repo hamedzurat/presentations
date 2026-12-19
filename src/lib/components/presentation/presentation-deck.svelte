@@ -92,7 +92,11 @@
 <svelte:window onkeydown={handleKeydown} />
 
 <div class="flex min-h-0 flex-1 flex-col gap-4">
-  <section aria-label={`Slide ${currentSlide + 1}`} aria-roledescription="slide" class="grid min-h-0 flex-1">
+  <section
+    aria-label={`Slide ${currentSlide + 1}`}
+    aria-roledescription="slide"
+    class="grid min-h-0 flex-1 grid-rows-[minmax(0,1fr)]"
+  >
     {#key currentSlide}
       <CurrentSlide />
     {/key}

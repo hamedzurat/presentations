@@ -49,7 +49,7 @@
 
   <div class="relative z-10 flex min-h-0 flex-1 flex-col gap-4">
     <header
-      class="neoretro-clr neoretro-border neoretro-shadow flex h-16 items-center justify-between gap-4 rounded p-2"
+      class="neoretro-clr neoretro-border neoretro-shadow flex h-16 shrink-0 items-center justify-between gap-4 rounded p-2"
       data-color={$themeState.headerColor}
     >
       <h1 class="my-auto flex min-w-0 flex-1 items-center gap-2 text-sm leading-normal sm:text-base">
