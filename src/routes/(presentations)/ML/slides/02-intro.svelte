@@ -26,8 +26,8 @@
     <Card.Header><Card.Title>What others have done</Card.Title></Card.Header>
     <Card.Content>
       <p>
-        Prior work improves readability, naming, and recompilation, but results are still modest. None handled
-        inlining or AVX code.
+        Prior work improves readability, naming, and recompilation, but results are still modest. None handled inlining
+        or AVX code.
       </p>
     </Card.Content>
   </Card.Root>
