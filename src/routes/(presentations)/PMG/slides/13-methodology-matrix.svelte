@@ -115,12 +115,13 @@
           {#each matrixRows as row (row.criterion)}
             <Table.Row>
               <Table.Cell class="px-3 py-2 text-[1em] font-bold sm:text-[1em]">{row.criterion}</Table.Cell>
-              <Table.Cell class="px-3 py-2 text-center font-mono text-[1em] font-black sm:text-[1em]"
-                >{row.spiral}</Table.Cell
-              >
+              <Table.Cell class="px-3 py-2 text-center font-mono text-[1em] font-black sm:text-[1em]">
+                {row.spiral}
+              </Table.Cell>
               <Table.Cell class="px-3 py-2 text-center font-mono text-[1em] sm:text-[1em]">{row.rup}</Table.Cell>
-              <Table.Cell class="px-3 py-2 text-center font-mono text-[1em] sm:text-[1em]">{row.incremental}</Table.Cell
-              >
+              <Table.Cell class="px-3 py-2 text-center font-mono text-[1em] sm:text-[1em]">
+                {row.incremental}
+              </Table.Cell>
               <Table.Cell class="px-3 py-2 text-center font-mono text-[1em] sm:text-[1em]">{row.waterfall}</Table.Cell>
               <Table.Cell class="px-3 py-2 text-center font-mono text-[1em] sm:text-[1em]">{row.scrum}</Table.Cell>
               <Table.Cell class="px-3 py-2 text-center font-mono text-[1em] sm:text-[1em]">{row.kanban}</Table.Cell>

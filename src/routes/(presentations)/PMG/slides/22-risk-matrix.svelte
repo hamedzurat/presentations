@@ -75,8 +75,8 @@
           </div>
 
           {#each impactLevels as imp (imp.value)}
-            {@const key = `${prob.value}-${imp.value}`}
-            {@const riskIds = cellRisks[key]}
+            {const key = $derived(`${prob.value}-${imp.value}`)}
+            {const riskIds = $derived(cellRisks[key])}
             <div
               class="neoretro-border-t neoretro-border-l neoretro-clr flex min-h-14 flex-col items-center justify-center gap-0.5 p-1.5 text-center"
               data-color={zoneColor(prob.value, imp.value)}

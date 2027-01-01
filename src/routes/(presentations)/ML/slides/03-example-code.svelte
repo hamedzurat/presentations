@@ -1,7 +1,7 @@
 <script lang="ts">
   import Badge from '#lib/components/ui/badge/badge.svelte';
   import * as Card from '#lib/components/ui/card/index.js';
-  import { CodeBlock } from '#lib/components/ui/code-block';
+  import { CodeBlock } from '#lib/components/ui/code-block/index.js';
 
   const ghidraOutput = `#include "../types.h"
 

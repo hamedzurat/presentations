@@ -32,9 +32,9 @@
         </p>
         <p>
           Pushing early architecture and workflow design directly contradicts Frontend Lead Priyanka Saha's Week 8
-          warning not to design the clerk's screen in month two—because <em
-            >“if the reading does not work, the workflow is a different workflow, or there isn't one.”</em
-          >
+          warning not to design the clerk's screen in month two—because <em>
+            “if the reading does not work, the workflow is a different workflow, or there isn't one.”
+          </em>
         </p>
       </div>
     </Card.Content>

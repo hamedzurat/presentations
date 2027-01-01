@@ -13,8 +13,9 @@
 >
   <Card.Root color="cyan" class="min-w-0 p-4">
     <Card.Header class="p-0 pb-3">
-      <Card.Title class="text-[22pt] leading-tight">5.0 Machine Learning Pipeline &amp; Feasibility Research</Card.Title
-      >
+      <Card.Title class="text-[22pt] leading-tight">
+        5.0 Machine Learning Pipeline &amp; Feasibility Research
+      </Card.Title>
     </Card.Header>
     <Card.Content class="space-y-4 p-0">
       <section class="space-y-2">

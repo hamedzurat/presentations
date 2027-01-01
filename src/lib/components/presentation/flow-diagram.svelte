@@ -155,16 +155,18 @@
         {#each graph.edges as e (e.from + '->' + e.to)}
           <path d={e.d} fill="none" stroke="currentColor" stroke-width="2" marker-end="url(#{uid}-arrow)" />
           {#if e.label}
-            <text x={e.mx} y={e.my - 8} text-anchor="middle" font-size="16" font-weight="600" fill="currentColor"
-              >{e.label}</text
-            >
+            <text x={e.mx} y={e.my - 8} text-anchor="middle" font-size="16" font-weight="600" fill="currentColor">
+              {e.label}
+            </text>
           {/if}
         {/each}
       </svg>
       {#each graph.nodes as n (n.id)}
         <div
-          class="neoretro-border neoretro-clr neoretro-shadow absolute flex items-center justify-center rounded px-4 text-center text-base leading-snug font-semibold"
-          class:border-dashed={n.decision}
+          class={[
+            'neoretro-border neoretro-clr neoretro-shadow absolute flex items-center justify-center rounded px-4 text-center text-base leading-snug font-semibold',
+            n.decision && 'border-dashed',
+          ]}
           data-color={n.color ?? 'white'}
           style="left: {n.x}px; top: {n.y}px; width: {n.w}px; height: {n.h}px;"
         >
@@ -175,9 +177,9 @@
   </div>
   <div class="absolute right-3 bottom-3 flex gap-2">
     <Button color="white" size="icon-sm" type="button" aria-label="Zoom in" onclick={() => zoomCenter(1.25)}>+</Button>
-    <Button color="white" size="icon-sm" type="button" aria-label="Zoom out" onclick={() => zoomCenter(1 / 1.25)}
-      >−</Button
-    >
+    <Button color="white" size="icon-sm" type="button" aria-label="Zoom out" onclick={() => zoomCenter(1 / 1.25)}>
+      −
+    </Button>
     <Button color="white" size="sm" type="button" onclick={fit}>Fit</Button>
   </div>
 </div>

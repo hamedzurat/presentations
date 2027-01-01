@@ -40,9 +40,9 @@
   <Card.Root color="white" class="h-full min-h-0 justify-center p-4 text-center sm:col-span-4 sm:row-span-2">
     <Card.Header class="space-y-1 pb-0">
       <p class="font-mono text-[1em] font-bold sm:text-[1em]">Should-Have</p>
-      <Card.Title class="text-[1em] leading-snug sm:text-[1.125em]"
-        >Re-scrutiny Intake &amp; Decision Letter Generation</Card.Title
-      >
+      <Card.Title class="text-[1em] leading-snug sm:text-[1.125em]">
+        Re-scrutiny Intake &amp; Decision Letter Generation
+      </Card.Title>
     </Card.Header>
     <Card.Content class="min-h-0 overflow-auto">
       <p class="text-[1em] leading-snug sm:text-[1em]">
@@ -76,9 +76,9 @@
   <Card.Root color="magenta" class="h-full min-h-0 justify-center p-4 text-center sm:col-span-6 sm:row-span-2">
     <Card.Header class="space-y-1 pb-0">
       <p class="font-mono text-[1em] font-bold sm:text-[1em]">Could-Have</p>
-      <Card.Title class="text-[1em] leading-snug sm:text-[1.125em]"
-        >Warehouse Retrieval Slips &amp; Status Lookups</Card.Title
-      >
+      <Card.Title class="text-[1em] leading-snug sm:text-[1.125em]">
+        Warehouse Retrieval Slips &amp; Status Lookups
+      </Card.Title>
     </Card.Header>
     <Card.Content class="min-h-0 overflow-auto">
       <p class="text-[1em] leading-snug sm:text-[1em]">
